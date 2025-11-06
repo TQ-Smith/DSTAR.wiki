@@ -1,1 +1,1 @@
-Welcome to the privateD wiki!
+Welcome to the DSTAR wiki!
