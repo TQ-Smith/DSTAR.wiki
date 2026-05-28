@@ -59,6 +59,10 @@ Options:
 
 ## Example Data
 
-## Examples
+In the */example* folder there are two files: *example.vcf.gz* containing the genotypes and *example.tsv* containing the sample population labels. The example contains a 10Mb simulated segment under the below demographic model. The fourth population is shown for completion and is not used by D*.
+
+<img width="395" height="317" alt="demography" src="https://github.com/user-attachments/assets/58973d7e-cfd5-4703-a19d-8ad08adfe569" />
+
+## Example
 
 ## Citation
