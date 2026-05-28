@@ -59,10 +59,21 @@ Options:
 
 ## Example Data
 
-In the */example* folder there are two files: *example.vcf.gz* containing the genotypes and *example.tsv* containing the sample population labels. The example contains a 10Mb simulated segment under the below demographic model. The fourth population is shown for completion and is not used by D*.
+In the **/example** folder there are two files: **example.vcf.gz** containing the genotypes and **example.tsv** containing the sample population labels. The example contains a 10Mb simulated segment under the below demographic model. The fourth population is shown for completion and is not used by D*.
 
 <img width="395" height="317" alt="demography" src="https://github.com/user-attachments/assets/58973d7e-cfd5-4703-a19d-8ad08adfe569" />
 
 ## Example
+
+We run D* on the example with 50 Kb blocks and an empirical bootstrap using 100 replicates.
+
+```
+dstar -r 100 -b 50000 example.vcf.gz example.tsv P1,P2,P3
+```
+
+The full/expanded command is
+```
+dstar --blockSize 50000 --MAF 0.000000 --missingAF 1.000000 --replicates 100 example.vcf.gz example.tsv P1,P2,P3
+```
 
 ## Citation
