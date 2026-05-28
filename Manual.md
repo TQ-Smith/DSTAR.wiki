@@ -10,7 +10,7 @@ The Pennsylvania State University
 
 ```
 conda install bioconda::dstar
-dstar -h
+dstar
 ```
 
 ## Building
@@ -19,7 +19,43 @@ Precompiled executables are found in the **bin/** directory of the git repo.
 
 ### Building on MacOS and Linux
 
+```
+make CC="gcc" CFLAGS="-c -Wall -g -I lib" LFLAGS="-g -o"
+```
+
 ## Options
+
+```
+DSTAR v1.0
+----------------------
+
+Written by T. Quinn Smith
+Principal Investigator: Zachary A. Szpiech
+The Pennsylvania State University
+
+Usage: dstar [options] <inFile.vcf.gz> <sampleToPop.tsv> <pop1>,<pop2>,<pop3>
+
+<inFile.vcf.gz>                    The input VCF file.
+<sampleToPop.tsv>                  Tab seperate file associating each sample with a population.
+<pop1>,<pop2>,<pop3>               Names of the populations to test.
+
+Prints to stdout by default.
+
+Options:
+    -g,--sampleSize        INT         The maximum standardized sample size. Site dropped if threshold not met.
+                                           Default at each site take number of lineages in smallest population.
+    -b,--blockSize         INT         Block size for weighted jackknife.
+                                           Default 2 MB.
+    -m,--MAF               DOUBLE      Biallelic sites with MAF <= DOUBLE are dropped.
+                                           Default 0; monomorphic sites are dropped.
+    -n,--missingAF         DOUBLE      Sites with proportion of missing genotype >= DOUBLE are dropped.
+                                           Default 1.
+    -r,--replicates        INT         Nonparametric bootstrap with INT number of replicates.
+                                           Default weighted-jackknife.
+    -z,--standard                      Calculates parametric bootstrap wth Z-distribution when -r is set.
+    -o,--out               STR         The output file basename.
+                                           Default stdout.
+```
 
 ## Example Data
 
