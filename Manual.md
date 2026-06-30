@@ -39,6 +39,7 @@ Usage: dstar [options] <inFile.vcf.gz> <sampleToPop.tsv> <pop1>,<pop2>,<pop3>
 <sampleToPop.tsv>                  Tab seperate file associating each sample with a population.
 <pop1>,<pop2>,<pop3>               Names of the populations to test.
 
+
 Prints to stdout by default.
 
 Options:
@@ -51,8 +52,8 @@ Options:
     -n,--missingAF         DOUBLE      Sites with proportion of missing genotype >= DOUBLE are dropped.
                                            Default 1.
     -r,--replicates        INT         Nonparametric bootstrap with INT number of replicates.
-                                           Default weighted-jackknife.
-    -z,--standard                      Calculates parametric bootstrap wth Z-distribution when -r is set.
+                                           Default 0. Weighted jackknife performed.
+    -z,--standard                      Calculates parametric bootstrap with Z-distribution when -r is set.
     -o,--out               STR         The output file basename.
                                            Default stdout.
 ```
